@@ -2,7 +2,8 @@
 
 | Callback | Notes |
 | -------- | ----- |
-|initialize | Called during `devsdk_service_start` |
+|initialize | Called during `devsdk_service_start()` |
+|stop | Called during `devsdk_service_stop()` |
 
 # Development in hybrid environment
 
