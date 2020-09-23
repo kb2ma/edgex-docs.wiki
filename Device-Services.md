@@ -1,5 +1,5 @@
-# devsdk callbacks
+# devsdk v2 callbacks
 
 | Callback | Notes |
 | -------- | ----- |
-|init      | Called during `devsdk_service_start` |
+|initialize | Called during `devsdk_service_start` |
